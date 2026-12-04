@@ -1,0 +1,5 @@
+scope,network,total_addresses,leased_addresses
+Office LAN,192.168.1.0/24,254,240
+Guest Wi-Fi,192.168.10.0/24,254,120
+Server VLAN,10.0.5.0/24,254,250
+Lab Network,192.168.20.0/24,254,60
